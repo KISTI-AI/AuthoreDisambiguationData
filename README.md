@@ -4,7 +4,7 @@
 
 This repository provides a manually labeled dataset for evaluating author disambiguation methods across multiple types of research outputs, including academic papers, patents, and research reports.
 
-The dataset consists of bibliographic metadata obtained from ScienceON. Each record represents an individual author or inventor associated with a research output. Manually assigned author identifiers are provided as ground-truth labels for performance evaluation.
+The dataset consists of bibliographic metadata obtained by KISTI. Each record represents an individual author or inventor associated with a research output. Manually assigned author identifiers are provided as ground-truth labels for performance evaluation.
 
 ## Dataset Summary
 
